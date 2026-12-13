@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "phobiamod",
+  "version": "${version}",
+  "name": "Фобии и болезни",
+  "description": "Каждые 4 минуты игроку выпадает случайная фобия или болезнь, которая меняет игру. /что <название> - краткое объяснение.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.phobiamod.PhobiaMod"],
+    "client": ["com.phobiamod.PhobiaModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
